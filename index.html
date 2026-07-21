@@ -9,13 +9,21 @@
     <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=DM+Sans:opsz,wght@9..40,400;9..40,500;9..40,600;9..40,700&family=Fraunces:opsz,wght@9..144,600;9..144,700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="styles.css" />
     <link rel="stylesheet" href="camera.css" />
+    <link rel="stylesheet" href="palette.css" />
+    <link rel="stylesheet" href="flow.css" />
+    <link rel="stylesheet" href="adjustments.css" />
+    <link rel="stylesheet" href="theme-previews.css" />
+    <link rel="stylesheet" href="marquee.css" />
+    <link rel="stylesheet" href="minimal-home.css" />
+    <link rel="stylesheet" href="color-accents.css" />
+    <link rel="stylesheet" href="caption-input.css" />
   </head>
   <body>
     <div class="noise"></div>
     <header class="site-header">
       <a class="brand" href="#top" aria-label="Campus Booth home"><span class="brand-mark">✦</span> campus booth</a>
-      <nav><a href="#create">Create</a><a href="#gallery">Inspo</a><a href="#how">How it works</a></nav>
-      <a class="mini-cta" href="#create">Make a strip <span>↗</span></a>
+      <nav><a data-open-flow href="#create">Create</a><a href="#gallery">Inspo</a><a href="#how">How it works</a></nav>
+      <a class="mini-cta" data-open-flow href="#create">Make a strip <span>↗</span></a>
     </header>
 
     <main id="top">
@@ -24,7 +32,7 @@
           <p class="eyebrow"><span></span> YOUR CAMPUS MEMORY MAKER</p>
           <h1>Make the moment<br /><em>a keepsake.</em></h1>
           <p class="hero-text">Turn study breaks, birthday chaos, and ordinary Tuesdays into a photo strip that feels entirely yours.</p>
-          <a class="primary-cta" href="#create">Create your strip <span>→</span></a>
+          <a class="primary-cta" data-open-flow href="#create">Create your strip <span>→</span></a>
           <div class="trust"><div class="avatars"><b>J</b><b>M</b><b>S</b><b>+</b></div><p>Loved by 12,000+ campus creatives</p></div>
         </div>
         <div class="hero-visual" aria-label="A preview of a Campus Booth photo strip">
@@ -34,7 +42,6 @@
             <div class="strip-top"><span>Campus Booth</span><span>08.26</span></div>
             <div class="hero-photo photo-a"><span>☺</span></div>
             <div class="hero-photo photo-b"><span>✌</span></div>
-            <div class="hero-photo photo-c"><span>♡</span></div>
             <p>golden hour &amp;<br />good company</p>
             <div class="strip-foot">YOU LOOK CUTE! <span>★</span></div>
           </div>
@@ -44,59 +51,35 @@
 
       <section class="marquee" aria-label="Photo strip themes"><div>Y2K DREAMS <i>✦</i> COZY STUDY CAFÉ <i>✦</i> RETRO REWIND <i>✦</i> BIRTHDAY ERA <i>✦</i> AFTER CLASS <i>✦</i></div></section>
 
-      <section id="create" class="creator-section">
-        <div class="section-heading"><div><p class="eyebrow"><span></span> YOUR TURN</p><h2>Build your <em>little joy.</em></h2></div><p>Pick a vibe, add your favourite snaps, and let the magic do the rest.</p></div>
-        <div class="creator-grid">
-          <div class="controls">
-            <div class="step"><div class="step-label"><b>01</b><span>CHOOSE YOUR VIBE</span></div>
-              <div class="themes" role="radiogroup">
-                <button class="theme active" data-theme="y2k"><span class="swatches"><i></i><i></i><i></i></span><strong>Y2K dreams</strong><small>Chrome &amp; candy</small></button>
-                <button class="theme" data-theme="cafe"><span class="swatches"><i></i><i></i><i></i></span><strong>Study café</strong><small>Warm &amp; bookish</small></button>
-                <button class="theme" data-theme="retro"><span class="swatches"><i></i><i></i><i></i></span><strong>Retro rewind</strong><small>Analog &amp; sunny</small></button>
-              </div>
-            </div>
-            <div class="step"><div class="step-label"><b>02</b><span>ADD YOUR MOMENTS</span><small>up to 3 photos</small></div>
-              <div class="upload-row">
-                <label class="upload-card" for="photo-input"><span class="upload-plus">+</span><strong>Add photos</strong><small>JPG, PNG or HEIC</small></label>
-                <input id="photo-input" type="file" accept="image/*" multiple hidden />
-                <button class="camera-card" id="open-camera" type="button"><span>⌁</span><strong>Use camera</strong><small>Take a fresh snap</small></button>
-                <div class="thumbs" id="thumbs"></div>
-              </div>
-            </div>
-            <div class="step"><div class="step-label"><b>03</b><span>SET THE SCENE</span></div>
-              <label class="caption-label" for="occasion">What's the occasion?</label>
-              <input id="occasion" maxlength="42" placeholder="e.g. Friday study break" />
-              <button class="generate" id="generate">✨ Create my caption <span>→</span></button>
-            </div>
-          </div>
-          <aside class="preview-wrap">
-            <div class="preview-title"><span>LIVE PREVIEW</span><span class="status" id="ai-status"><i></i> Caption studio ready</span></div>
-            <div id="preview" class="preview theme-y2k">
-              <div class="preview-head"><span id="strip-theme">Y2K DREAMS</span><span>CB-024</span></div>
-              <div class="preview-photos">
-                <div class="preview-photo placeholder"><span>☺</span></div><div class="preview-photo placeholder"><span>✦</span></div><div class="preview-photo placeholder"><span>♡</span></div>
-              </div>
-              <div class="caption" id="caption">good vibes,<br />great people</div>
-              <div class="preview-bottom"><span id="strip-date">JULY 2026</span><span>♥</span><span>MEMORY MADE</span></div>
-              <span class="deco deco-a">★</span><span class="deco deco-b">♥</span>
-            </div>
-            <div class="preview-actions"><button id="shuffle" aria-label="Shuffle caption">↻</button><button class="download" id="download">Download strip <span>↓</span></button></div>
-          </aside>
-        </div>
+      <section id="create" class="creator-section flow-shell">
+        <button class="flow-home" data-home type="button">← Back to home</button>
+        <div class="flow-page active" data-flow-page="theme"><p class="eyebrow"><span></span> STEP 1 OF 3</p><h2>Choose your <em>vibe.</em></h2><p class="flow-intro">Start with the energy you want your strip to hold.</p><div class="themes flow-themes" role="radiogroup"><button class="theme active" data-theme="y2k"><span class="swatches"><i></i><i></i><i></i></span><strong>Y2K dreams</strong><small>Chrome &amp; candy</small></button><button class="theme" data-theme="cafe"><span class="swatches"><i></i><i></i><i></i></span><strong>Study café</strong><small>Warm &amp; bookish</small></button><button class="theme" data-theme="retro"><span class="swatches"><i></i><i></i><i></i></span><strong>Retro rewind</strong><small>Analog &amp; sunny</small></button></div></div>
+        <div class="flow-page" data-flow-page="method"><p class="eyebrow"><span></span> STEP 2 OF 3</p><h2>Add your <em>moments.</em></h2><p class="flow-intro">How would you like to add your two photos?</p><div class="method-cards"><button class="method-card" data-flow-next="upload" type="button"><span>↑</span><strong>Upload photos</strong><small>Choose saved snaps from your device</small></button><button class="method-card" data-flow-next="camera" type="button"><span>⌁</span><strong>Use camera</strong><small>Take fresh photos with a 3-second timer</small></button></div></div>
+        <div class="flow-page" data-flow-page="upload"><p class="eyebrow"><span></span> UPLOAD PHOTOS</p><h2>Pick your <em>favourites.</em></h2><p class="flow-intro">Add up to two photos, then make your caption.</p><div class="upload-row flow-upload"><label class="upload-card" for="photo-input"><span class="upload-plus">+</span><strong>Add photos</strong><small>JPG, PNG or HEIC</small></label><input id="photo-input" type="file" accept="image/*" multiple hidden /><div class="thumbs" id="thumbs"></div></div><button class="generate flow-next" data-flow-next="finish" type="button">Continue <span>→</span></button></div>
+        <div class="flow-page" data-flow-page="camera"><p class="eyebrow"><span></span> CAMPUS CAM</p><h2>Get ready to <em>pose.</em></h2><p class="flow-intro">Your camera opens separately and gives you a three-second countdown.</p><button class="generate flow-next" id="open-camera" type="button">Open camera <span>⌁</span></button></div>
+        <div class="flow-page flow-finish" data-flow-page="finish"><div class="finish-copy"><p class="eyebrow"><span></span> STEP 3 OF 3</p><h2>Make it <em>yours.</em></h2><label class="caption-label" for="occasion">What's the occasion?</label><input id="occasion" maxlength="42" placeholder="e.g. Friday study break" /><button class="generate" id="generate">✨ Create my caption <span>→</span></button><button class="text-button" data-flow-next="method" type="button">Add or change photos</button></div><aside class="preview-wrap"><div class="preview-title"><span>YOUR STRIP</span><span class="status" id="ai-status"><i></i> Caption studio ready</span></div><div id="preview" class="preview theme-y2k"><div class="preview-head"><span id="strip-theme">Y2K DREAMS</span><span>CB-024</span></div><div class="preview-photos"><div class="preview-photo placeholder"><span>☺</span></div><div class="preview-photo placeholder"><span>✦</span></div></div><div class="caption" id="caption">good vibes,<br />great people</div><div class="preview-bottom"><span id="strip-date">JULY 2026</span><span id="preview-footer-widget">♥</span><span>MEMORY MADE</span></div><span id="preview-widget-a" class="deco deco-a">✦</span><span id="preview-widget-b" class="deco deco-b">♥</span></div><div class="preview-actions"><button id="shuffle" aria-label="Shuffle caption">↻</button><button class="download" id="download">Download strip <span>↓</span></button></div></aside></div>
       </section>
 
-      <section id="gallery" class="gallery-section"><div class="section-heading"><div><p class="eyebrow"><span></span> CAMPUS DIARIES</p><h2>Made for <em>your era.</em></h2></div><a href="#create">Start creating ↗</a></div><div class="gallery"><article class="gallery-card g1"><span>the birthday bunch</span><b>♡</b></article><article class="gallery-card g2"><span>library legends</span><b>☕</b></article><article class="gallery-card g3"><span>sunset society</span><b>✦</b></article></div></section>
+      <section id="gallery" class="gallery-section"><div class="section-heading"><div><p class="eyebrow"><span></span> CAMPUS DIARIES</p><h2>Made for <em>your era.</em></h2></div><a data-open-flow href="#create">Start creating ↗</a></div><div class="gallery"><article class="gallery-card g1"><span>the birthday bunch</span><b>♡</b></article><article class="gallery-card g2"><span>library legends</span><b>☕</b></article><article class="gallery-card g3"><span>sunset society</span><b>✦</b></article></div></section>
 
       <section id="how" class="how"><p class="eyebrow"><span></span> SIMPLE AS 1, 2, 3</p><div><h2>Less scrolling.<br /><em>More remembering.</em></h2><div class="how-steps"><p><b>01</b> Pick your vibe</p><p><b>02</b> Drop your photos</p><p><b>03</b> Share the joy</p></div></div></section>
     </main>
     <div class="camera-modal" id="camera-modal" aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="camera-title">
       <div class="camera-panel">
         <div class="camera-top"><div><p class="eyebrow"><span></span> CAMPUS CAM</p><h3 id="camera-title">Strike a pose.</h3></div><button id="close-camera" class="close-camera" type="button" aria-label="Close camera">×</button></div>
-        <div class="camera-stage"><video id="camera-video" autoplay playsinline muted></video><div class="camera-empty" id="camera-empty">Your camera preview will appear here.</div></div>
-        <div class="camera-actions"><p>Keep it cute. You can add up to 3 snaps.</p><button class="generate camera-capture" id="capture-photo" type="button">Capture photo <span>◉</span></button></div>
+        <div id="camera-strip" class="preview camera-strip theme-y2k" aria-label="Live photo-strip camera preview">
+          <div class="preview-head"><span id="camera-strip-theme">Y2K DREAMS</span><span>LIVE</span></div>
+          <div class="preview-photos"><div class="preview-photo camera-live-frame" id="camera-live-frame"><video id="camera-video" autoplay playsinline muted></video><div class="camera-empty" id="camera-empty">Your camera preview will appear here.</div><div class="camera-countdown" id="camera-countdown" aria-live="polite"></div></div><div class="preview-photo camera-next-frame" id="camera-next-frame"><span>✦</span></div></div>
+          <div class="caption">ready for<br />your close-up</div>
+          <div class="preview-bottom"><span>LIVE PREVIEW</span><span id="camera-footer-widget">♥</span><span>CAMPUS BOOTH</span></div>
+          <span id="camera-widget-a" class="deco deco-a">✦</span><span id="camera-widget-b" class="deco deco-b">♥</span>
+        </div>
+        <div class="camera-actions"><p id="camera-hint">Keep it cute. Take 2 snaps for your strip.</p><button class="generate camera-capture" id="capture-photo" type="button">Capture photo <span>◉</span></button></div>
       </div>
     </div>
     <footer><a class="brand" href="#top"><span class="brand-mark">✦</span> campus booth</a><p>Made for the moments between the moments.</p><span>© 2026</span></footer>
     <script src="app.js"></script>
+    <script src="export.js"></script>
+    <script src="theme-previews.js"></script>
   </body>
 </html>
