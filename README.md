@@ -1,15 +1,15 @@
 # Campus Booth
 
-Campus Booth is an offline-first photo-strip maker for students and youth to capture campus moments such as study dates, CCA events, birthdays, orientations, graduations, and everyday hangouts.
+Campus Booth is an offline-first photo-strip maker for students and youth to capture campus moments such as study dates, extracurricular activities, birthdays, orientations, graduations, and everyday hangouts.
 
-Users can take four photos with their device camera, choose a visual theme, customise their strip, generate mood-matched captions locally, and download a shareable PNG keepsake.
+Users can take or upload two photos, choose a visual theme, customise their strip, generate mood-matched captions locally or type their own captions, and download a shareable PNG keepsake.
 
 ## Features
 
-- Four-shot photo booth flow with countdown and retake support
+- Two-shot photo booth flow with countdown and retake support
 - Browser camera capture and photo upload support
 - Campus-inspired visual themes
-- Occasion picker for study dates, birthdays, CCA events, orientations, graduations, and hangouts
+- Occasion picker for study dates, birthdays, extracurricular activities, orientations, graduations, and hangouts
 - Mood-matched caption suggestions generated locally in the browser
 - Photo-strip customisation with title, caption, date, stickers, and frames
 - PNG download for sharing or printing
@@ -24,6 +24,8 @@ Users can take four photos with their device camera, choose a visual theme, cust
 
 ### Start the app
 
+No API key, account, or environment variables are required.
+
 ```powershell
 node server.mjs
 ```
@@ -37,7 +39,7 @@ Camera capture requires `localhost` during local development or HTTPS after depl
 1. Choose a campus occasion and photo-strip theme.
 2. Capture photos with the camera or upload existing photos.
 3. Retake any photo if needed.
-4. Select a mood-matched caption and customise the strip.
+4. Select or type a mood-matched caption and customise the strip.
 5. Download the finished photo strip as a PNG.
 
 ## Privacy
@@ -51,7 +53,7 @@ Campus Booth is designed to be privacy-first.
 
 ## Built with Codex and GPT-5.6
 
-Campus Booth was built during OpenAI Build Week using Codex with GPT-5.6.
+Campus Booth was built during OpenAI Build Week by collaborating with Codex using GPT-5.6 for product planning, implementation, debugging, and refinement.
 
 Codex and GPT-5.6 were used to:
 
