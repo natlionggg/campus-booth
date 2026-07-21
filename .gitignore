@@ -1,2 +1,4 @@
 # Keep any locally created credentials out of source control.
 .env
+.env.local
+node_modules/
