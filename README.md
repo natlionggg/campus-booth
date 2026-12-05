@@ -49,13 +49,6 @@ Open <http://localhost:3000> and allow camera access when prompted. These comman
 
 > Browsers only allow camera access over HTTPS or on `localhost`.
 
-## Screenshots
-
-<!-- Replace with your own screenshots -->
-| Choose a style | Take photos | Finished strip |
-|---|---|---|
-| ![](assets/style.png) | ![](assets/capture.png) | ![](assets/strip.png) |
-
 ## About
 
 Built solo for **OpenAI Build Week** (category: *Apps for Your Life*), July 2026, with Codex as an AI pair programmer.
