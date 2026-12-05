@@ -4,7 +4,7 @@
 
 **[Try it live →](https://natlionggg.github.io/campus-booth/)**
 
-<img width="1527" height="955" alt="image" src="https://github.com/user-attachments/assets/d9c5d974-379d-48a9-8a5a-4133f36c7fca" />
+<img width="1527" height="955" alt="Campus Booth photo strip example" src="https://github.com/user-attachments/assets/d9c5d974-379d-48a9-8a5a-4133f36c7fca" />
 
 
 ---
