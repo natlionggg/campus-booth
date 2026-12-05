@@ -1,83 +1,65 @@
 # Campus Booth
 
-Campus Booth is an offline-first photo-strip maker for students and youth to capture campus moments such as study dates, extracurricular activities, birthdays, orientations, graduations, and everyday hangouts.
+**Make the moment a keepsake.** An offline-first, privacy-first photo booth for students: snap two photos, style them, and download a photo strip, all in the browser.
 
-Users can take or upload two photos, choose a visual theme, customise their strip, generate mood-matched captions locally or type their own captions, and download a shareable PNG keepsake.
+**[Try it live →](https://natlionggg.github.io/campus-booth/)**
+
+<img width="1527" height="955" alt="image" src="https://github.com/user-attachments/assets/d9c5d974-379d-48a9-8a5a-4133f36c7fca" />
+
+
+---
 
 ## Features
 
-- Two-shot photo booth flow with countdown and retake support
-- Browser camera capture and photo upload support
-- Campus-inspired visual themes
-- Occasion picker for study dates, birthdays, extracurricular activities, orientations, graduations, and hangouts
-- Mood-matched caption suggestions generated locally in the browser
-- Photo-strip customisation with title, caption, date, stickers, and frames
-- PNG download for sharing or printing
-- Privacy-first design: no account, cloud storage, external API, or usage cost
+- **Two-shot photo booth** with countdown and retakes
+- **Camera or upload:** take photos live or upload existing ones
+- **Campus-themed styles** and an occasion picker (study dates, birthdays, CCAs, orientations, graduations, hangouts)
+- **Captions:** mood-matched suggestions generated locally, or write your own
+- **Customisable strip:** title, caption, date, stickers and frames
+- **PNG export:** download the finished strip in one click
+
+## Privacy by design
+
+- No accounts, sign-ups or tracking
+- Photos never leave your device: no cloud storage and no external API calls
+- Free to run, with no API keys or usage costs
+
+## How it works
+
+| Part | Approach |
+|---|---|
+| Camera | Browser **MediaDevices API** (`getUserMedia`) |
+| Strip composition | **HTML Canvas**: photos, frames, stickers and text drawn onto one canvas |
+| Export | Canvas → PNG download |
+| Hosting | Static site on **GitHub Pages** |
+
+**Tech stack:** HTML, CSS, JavaScript (no framework). A small Node.js server is used only for local development.
 
 ## Run locally
 
-### Requirements
+Requires **Node.js 20+**.
 
-- Node.js 18 or later
-- A modern browser with camera support
-
-### Start the app
-
-No API key, account, or environment variables are required.
-
-```powershell
+```bash
+git clone https://github.com/natlionggg/campus-booth.git
+cd campus-booth
 node server.mjs
 ```
 
-Open `http://localhost:3000` in a browser.
+Open <http://localhost:3000> and allow camera access when prompted. These commands work on Windows, macOS and Linux.
 
-Camera capture requires `localhost` during local development or HTTPS after deployment. Allow camera permission when prompted.
+> Browsers only allow camera access over HTTPS or on `localhost`.
 
-## How to use
+## Screenshots
 
-1. Choose a campus occasion and photo-strip theme.
-2. Capture photos with the camera or upload existing photos.
-3. Retake any photo if needed.
-4. Select or type a mood-matched caption and customise the strip.
-5. Download the finished photo strip as a PNG.
+<!-- Replace with your own screenshots -->
+| Choose a style | Take photos | Finished strip |
+|---|---|---|
+| ![](assets/style.png) | ![](assets/capture.png) | ![](assets/strip.png) |
 
-## Privacy
+## About
 
-Campus Booth is designed to be privacy-first.
-
-- Captions are created locally from themed, occasion-aware templates.
-- Captured and uploaded photos remain in the browser.
-- Photos are only used for on-device preview and download.
-- The app has no account system, external API calls, cloud storage, or tracking.
-
-## Built with Codex and GPT-5.6
-
-Campus Booth was built during OpenAI Build Week by collaborating with Codex using GPT-5.6 for product planning, implementation, debugging, and refinement.
-
-Codex and GPT-5.6 were used to:
-
-- Plan the camera-to-photo-strip user journey and application structure
-- Implement browser camera permissions, multi-shot capture, retakes, and upload handling
-- Build the photo-strip composition and PNG export workflow
-- Create the local mood-matched caption engine and theme system
-- Improve responsive UI behaviour, privacy design, and error handling
-- Debug local Node.js serving and browser camera-access issues
-- Refine this README and the project setup instructions
-
-The final application intentionally works without a paid AI API. This makes the experience reliable, free to run, and privacy-friendly while demonstrating how Codex and GPT-5.6 accelerated the engineering workflow.
-
-## Tech stack
-
-- HTML, CSS, and JavaScript
-- Node.js
-- Browser MediaDevices API for camera capture
-- Canvas-based image composition and PNG export
-
-## Hackathon category
-
-**Apps for Your Life**
+Built solo for **OpenAI Build Week** (category: *Apps for Your Life*), July 2026, with Codex as an AI pair programmer.
 
 ## License
 
-This project is released under the MIT License.
+[MIT](LICENSE)
